@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-# AIOps Proof of Technology
+# AIOps Proof of Technology - jan 26
 
 Hands on experience using IBM Solutions with predefined scenarios.
 
